@@ -1,0 +1,25 @@
+{
+  "name": "signia-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "API para seguimiento de progreso de usuarios",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app.js",
+    "dev": "node --watch app.js",
+    "prod": "NODE_ENV=production node app.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.2",
+    "nodemon": "^3.1.10"
+  }
+}
+
+
+
+
